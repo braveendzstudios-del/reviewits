@@ -285,5 +285,7 @@ class rvts_review_heading extends \Elementor\Widget_Base {
                 return;
             }
         }
+
+        
     }
 }

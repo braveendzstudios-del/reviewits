@@ -27,6 +27,13 @@ class rvts_autoloader{
             $base .  'elementor/widget/reviews/grid/style/' . $class_name . '.php',
 
 
+            /** Review Carousel Widgets */
+            $base . 'elementor/widget/reviews/carousel/' . $class_name . '.php',
+            $base . 'elementor/widget/reviews/carousel/controls/' . $class_name . '.php',
+            $base . 'elementor/widget/reviews/carousel/rendering/' . $class_name . '.php',
+            $base . 'elementor/widget/reviews/carousel/style/' . $class_name . '.php',
+
+
             /**Widget For Reviews */
             
             /** Heading Widget */

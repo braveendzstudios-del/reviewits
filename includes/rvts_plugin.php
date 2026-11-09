@@ -391,6 +391,10 @@ class rvts_plugin
         );
 
         $widgets_manager->register_widget_type(
+            new \rvts_review_carousel()
+        );
+
+        $widgets_manager->register_widget_type(
             new \rvts_review_heading()
         );
 

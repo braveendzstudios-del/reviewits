@@ -20,6 +20,8 @@ class rvts_get_review_field_options {
 
         $cached_options = wp_cache_get(
             $cache_key,
+
+
             rvts_review_cache::CACHE_GROUP,
             false,
             $cache_found
