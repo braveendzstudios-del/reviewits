@@ -110,6 +110,19 @@ function rvts_enqueue_scripts()
         true
     );
 
+    wp_enqueue_script(
+        'reviewits-rvts-review-carousel',
+        plugins_url(
+            'elementor/assets/js/rvts_review_carousel.js',
+            __FILE__
+        ),
+        ['jquery'],
+        file_exists($read_more_script_path)
+            ? (string) filemtime($read_more_script_path)
+            : '1.0.0',
+        true
+    );
+
     wp_localize_script(
         'reviewits-rvts-form-ajax-handler',
         'rvts_ajax',
@@ -173,6 +186,18 @@ function rvts_enqueue_styles()
         'reviewits-rvts-review-grid-style',
         plugins_url(
             'elementor/assets/css/rvts_grid.css',
+            __FILE__
+        ),
+        [],
+        file_exists($read_more_style_path)
+            ? (string) filemtime($read_more_style_path)
+            : '1.0.0'
+    );
+
+    wp_enqueue_style(
+        'reviewits-rvts-review-carousel-style',
+        plugins_url(
+            'elementor/assets/css/rvts_review_carousel.css',
             __FILE__
         ),
         [],

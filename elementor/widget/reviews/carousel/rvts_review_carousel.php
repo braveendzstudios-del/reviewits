@@ -1,6 +1,10 @@
 
 <?php
 
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+
 class rvts_review_carousel extends \Elementor\Widget_Base {
 
     public function get_name() {
@@ -8,6 +12,7 @@ class rvts_review_carousel extends \Elementor\Widget_Base {
         return 'rvts_review_carousel';
 
     }
+
 
     public function get_title() {
 
@@ -18,11 +23,13 @@ class rvts_review_carousel extends \Elementor\Widget_Base {
 
     }
 
+
     public function get_icon() {
 
         return 'eicon-slider-push';
 
     }
+
 
     public function get_categories() {
 
@@ -30,15 +37,24 @@ class rvts_review_carousel extends \Elementor\Widget_Base {
 
     }
 
+
     protected function register_controls() {
 
-        // Carousel controls will be registered here.
+        ( new rvts_review_carousel_controls() )->register( $this );
+
+        ( new rvts_review_carousel_style_controls() )->register( $this );
 
     }
 
+
     protected function render() {
 
-        // Carousel rendering will be implemented here.
+        $settings = $this->get_settings_for_display();
+
+        ( new rvts_review_carousel_render() )->render(
+            $settings
+        );
+        
 
     }
 
