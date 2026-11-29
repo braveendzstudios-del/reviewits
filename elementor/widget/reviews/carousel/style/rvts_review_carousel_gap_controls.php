@@ -1,6 +1,10 @@
 
 <?php
 
+if (! defined('ABSPATH')) {
+    exit;
+}
+
 class rvts_review_carousel_gap_controls {
 
     public function register( \Elementor\Widget_Base $widget ) {

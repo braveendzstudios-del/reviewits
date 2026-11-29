@@ -3,7 +3,7 @@ Contributors: kulwindersingh5555
 Tags: testimonials, reviews, elementor, star ratings, customer reviews
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,12 @@ Yes. You can use Elementor and the available Reviewits widget controls to custom
 Reviewits can be useful for business websites, agencies, freelancers, service providers, and other WordPress websites that want to showcase customer feedback.
 
 == Changelog ==
+
+= 1.0.1 =
+* Added a customizable review carousel widget for Elementor.
+* Added responsive slide settings and navigation controls.
+* Added customizable carousel arrows and pagination.
+* Improved carousel spacing and slide layout.
 
 = 1.0.0 =
 * Initial release.
