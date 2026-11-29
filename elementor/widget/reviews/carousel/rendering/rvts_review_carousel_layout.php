@@ -153,6 +153,17 @@ class rvts_review_carousel_layout {
         echo '</div>';
         echo '</div>';
 
+            /*
+            * Arrow icon settings.
+            */
+            $previous_arrow_icon = ! empty( $settings['carousel_prev_arrow_icon']['url'] )
+                ? $settings['carousel_prev_arrow_icon']['url']
+                : plugins_url( '../../../../assets/svg/arrow-left.svg', __FILE__ );
+
+            $next_arrow_icon = ! empty( $settings['carousel_next_arrow_icon']['url'] )
+                ? $settings['carousel_next_arrow_icon']['url']
+                : plugins_url( '../../../../assets/svg/arrow-right.svg', __FILE__ );
+
         /*
          * Navigation arrows.
          */
@@ -160,6 +171,7 @@ class rvts_review_carousel_layout {
 
             echo '<div class="rvts-review-carousel-arrows">';
 
+            
             echo '<button
                 type="button"
                 class="rvts-review-carousel-prev"
@@ -167,7 +179,11 @@ class rvts_review_carousel_layout {
                     'Previous reviews',
                     'reviewits'
                 ) . '">
-                &#10094;
+                <span
+                    class="rvts-review-carousel-arrow-icon"
+                    aria-hidden="true"
+                    style="--rvts-arrow-icon-url: url(&quot;' . esc_url( $previous_arrow_icon ) . '&quot;);">
+                </span>
             </button>';
 
             echo '<button
@@ -177,7 +193,11 @@ class rvts_review_carousel_layout {
                     'Next reviews',
                     'reviewits'
                 ) . '">
-                &#10095;
+                <span
+                    class="rvts-review-carousel-arrow-icon"
+                    aria-hidden="true"
+                    style="--rvts-arrow-icon-url: url(&quot;' . esc_url( $next_arrow_icon ) . '&quot;);">
+                </span>
             </button>';
 
             echo '</div>';

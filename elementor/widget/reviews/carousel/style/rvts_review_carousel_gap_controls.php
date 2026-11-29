@@ -34,7 +34,7 @@ class rvts_review_carousel_gap_controls {
                 ],
                 'selectors' => [
                     '{{WRAPPER}} .rvts-review-carousel-track' =>
-                        'gap: {{SIZE}}{{UNIT}};',
+                        '--rvts-carousel-gap: {{SIZE}}{{UNIT}};',
                 ],
             ]
         );

@@ -91,12 +91,21 @@ class rvts_review_carousel_controls {
         ( new rvts_review_carousel_arrows_controls() )->register(
             $widget
         );
+        
 
         /*
          * Pagination selection.
          */
         ( new rvts_review_carousel_pagination_controls() )->register(
             $widget
+        );
+
+        /*
+         * arrow icon selection.
+         */
+
+        ( new rvts_review_carousel_arrow_icon_controls() )->register(
+            $widget 
         );
         
         /*
