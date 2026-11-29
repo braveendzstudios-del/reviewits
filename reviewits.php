@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Reviewits
- * Description: This Plugin helps you to create fully customizable testimonials and reviews for your website using Elementor Page Builder.
+ * Description: Testimonials and reviews for Elementor: review form, photos, star ratings, grid and carousel layouts. Works with free Elementor.
  * Version: 1.0.1
  * Requires at least: 6.2
  * Requires PHP: 8.0

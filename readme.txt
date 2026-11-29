@@ -1,6 +1,6 @@
-=== Reviewits ===
+=== Reviewits – Testimonials & Reviews Carousel for Elementor ===
 Contributors: kulwindersingh5555
-Tags: testimonials, reviews, elementor, star ratings, customer reviews
+Tags: Tags: testimonials, reviews, elementor, testimonial carousel, review form
 Tested up to: 7.1
 Requires PHP: 8.0
 Stable tag: 1.0.1
@@ -12,13 +12,7 @@ Create custom WordPress testimonial pages with Elementor. Display customer revie
 == Description ==
 
 **Reviewits – WordPress Testimonial and Review Plugin for Elementor**
-
-Reviewits helps you build customized testimonial pages and display customer reviews on your WordPress website using Elementor.
-
-Create a review layout that matches your website's design and showcase customer feedback with photos and star ratings. Use Elementor's editing interface to customize your testimonial presentation without manually building the entire layout from scratch.
-
-Whether you're building a business website, service website, agency website, or portfolio, Reviewits helps you present customer testimonials in a clear and attractive format.
-
+Reviewits is a testimonials and reviews plugin for Elementor. Add a review form to your site, collect customer reviews with photos and star ratings, and show them in a grid or a carousel designed in Elementor.
 **Key Features**
 
 * **Custom Testimonial Pages:** Build personalized testimonial page layouts using Elementor.
@@ -54,40 +48,59 @@ https://youtu.be/6E-LMSx42z8
 
 = What is Reviewits? =
 
-Reviewits is a WordPress testimonial and review plugin that works with Elementor. It helps you create customized testimonial pages and display customer reviews with photos and star ratings.
+Reviewits is a testimonials and reviews plugin for Elementor. It lets visitors send reviews through a form and shows them on your site in a grid or a carousel that you design in Elementor.
+
+= How do I add testimonials to Elementor? =
+
+Install and activate Elementor and Reviewits, then open a page in Elementor. Add the Reviewits form where you want visitors to send reviews, and add the Reviewits grid or carousel where you want reviews displayed. Style everything from the Elementor panel.
 
 = Do I need Elementor to use Reviewits? =
 
-Yes. Elementor must be installed and activated to use Reviewits' Elementor widgets.
+Yes. Elementor must be installed and activated, because Reviewits works through Elementor widgets.
 
-= Can I create a custom testimonial page with Reviewits? =
+= Do I need Elementor Pro? =
 
-Yes. You can use Elementor to build a customized testimonial page and arrange your review content to match your website's design.
+No. Reviewits works with the free version of Elementor. The review grid and carousel are built into Reviewits, so you don't need Elementor Pro's Loop Builder.
 
-= Can I display customer photos with testimonials? =
+= Can visitors submit reviews from my website? =
 
-Yes. Reviewits includes image fields that allow customer photos to be displayed alongside review content.
+Yes. Reviewits includes a review form, and visitors can submit a review without the page reloading.
+
+= Can I use more than one review form on my site? =
+
+Yes. You can add several forms and place them on different pages.
+
+= Can I show reviews in a carousel? =
+
+Yes. The Reviewits carousel widget lets you set how many slides show at once, autoplay and speed, and customize the arrows and pagination.
+
+= Can I show reviews in a grid? =
+
+Yes. The Reviewits grid widget shows your reviews in a grid layout that you style with Elementor.
+
+= Can I add customer photos to testimonials? =
+
+Yes. Reviewits includes an image field, so customer photos can be shown next to their reviews.
 
 = Does Reviewits support star ratings? =
 
-Yes. Reviewits supports star-rating fields for displaying customer ratings in your testimonial layouts.
+Yes. You can collect star ratings in the form and display them in your grid or carousel.
 
-= Can I display reviews in a grid? =
+= Can I choose which fields appear in the review form? =
 
-Yes. Reviewits supports displaying reviews using Elementor Grid layouts.
+Yes. You can set up the form fields, such as name, email, review text, star rating and photo, in the widget settings.
 
-= Does Reviewits support AJAX-powered review submissions? =
+= Can I change colors, fonts and spacing? =
 
-Yes. Reviewits supports AJAX-powered review submission functionality.
+Yes. The Reviewits widgets use Elementor's own style controls, so you can match the layout to your site's design without writing CSS.
 
-= Can I customize the appearance of my testimonials? =
+= What data does Reviewits store? =
 
-Yes. You can use Elementor and the available Reviewits widget controls to customize your testimonial layout and presentation.
+Reviewits stores what a visitor enters in the review form (for example name, email, review text, rating and photo) in your WordPress database. It does not send this data to any external service.
 
-= Who can benefit from Reviewits? =
+= Who is Reviewits for? =
 
-Reviewits can be useful for business websites, agencies, freelancers, service providers, and other WordPress websites that want to showcase customer feedback.
-
+Reviewits suits business websites, agencies, freelancers and service providers who want to collect and show customer feedback on an Elementor site.
 == Changelog ==
 
 = 1.0.1 =
